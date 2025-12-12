@@ -8,6 +8,6 @@ $(TARGET): $(SOURCE)
 	./flame
 
 clean:
-	find . -type f ! -path "./.git/*" ! -name "flame.c" ! -name "incident.txt" ! -name "Makefile" ! -name "README.md" -delete
+	find . -type f ! -path "./.git/*" ! -name "flame.c" ! -name "incident.txt" ! -name "Makefile" ! -name "README.md" ! -name "flame.gif" -delete
 
 .PHONY: clean flame

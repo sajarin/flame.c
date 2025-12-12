@@ -2,6 +2,8 @@
 
 3D ASCII flame animation in C.
 
+![Flame animation](flame.gif)
+
 ## Usage
 
 ```bash
